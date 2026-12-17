@@ -88,6 +88,11 @@ serviceAccount:
   name: ""
   annotations: {}
 
+# Enable a default-deny NetworkPolicy (recommended for cluster-wide DNS).
+# Allows DNS to kube-system, intra-chart traffic, and the service ports.
+networkPolicy:
+  enabled: true
+
 rbac:
   # If true, create & use RBAC resources
   create: true
